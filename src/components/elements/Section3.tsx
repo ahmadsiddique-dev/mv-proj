@@ -2,7 +2,10 @@ import { Link } from "react-router";
 
 const Section3 = () => {
     return (
-        <div id="jumanji" className="min-h-[50vh] flex items-center justify-between px-7 flex-col sm:flex-row md:px-16 lg:px-24 gap-10">
+        <div
+            id="jumanji"
+            className="min-h-[50vh] flex items-center justify-between px-7 flex-col sm:flex-row md:px-16 lg:px-24 gap-10"
+        >
             <div className="max-w-xl">
                 <h2 className="mt-3 text-5xl md:text-7xl font-black tracking-tight">
                     Jumanji: Open World

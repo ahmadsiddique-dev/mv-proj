@@ -25,20 +25,22 @@ const content = [
 export function Hero() {
     const plugin = React.useRef(Autoplay({ delay: 2000 }));
     return (
-        <Carousel plugins={[plugin.current]} className="w-full">
-            <CarouselContent>
-                {content.map((c, index) => (
-                    <CarouselItem key={index}>
-                        <div className="">
-                            <Card className="h-[90vh] m-0 p-0 rounded-none w-full bg-blend-hue bg-blue-300">
-                                <CardContent className="flex m-0 p-0 items-center justify-center">
-                                    <img src={c.image} alt={c.alt} />
-                                </CardContent>
-                            </Card>
-                        </div>
-                    </CarouselItem>
-                ))}
-            </CarouselContent>
-        </Carousel>
+        <div className="">
+            <Carousel plugins={[plugin.current]} className="w-full">
+                <CarouselContent>
+                    {content.map((c, index) => (
+                        <CarouselItem key={index}>
+                            <div className="">
+                                <Card className="h-[90vh] m-0 p-0 rounded-none w-full bg-blend-hue bg-blue-300">
+                                    <CardContent className="flex m-0 p-0 items-center justify-center">
+                                        <img src={c.image} alt={c.alt} />
+                                    </CardContent>
+                                </Card>
+                            </div>
+                        </CarouselItem>
+                    ))}
+                </CarouselContent>
+            </Carousel>
+        </div>
     );
 }
