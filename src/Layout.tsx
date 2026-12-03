@@ -1,15 +1,13 @@
-import { Outlet } from 'react-router'
-import Navbar from './components/elements/Navbar'
+import { Outlet } from "react-router";
+import Navbar from "./components/elements/Navbar";
 
 const Layout = () => {
-  return (
-    <div>
-      <Navbar />
-      <div>
-        {<Outlet />}
-      </div>
-    </div>
-  )
-}
+    return (
+        <div>
+            <Navbar />
+            <div>{<Outlet />}</div>
+        </div>
+    );
+};
 
-export default Layout
+export default Layout;

@@ -1,11 +1,7 @@
-import React from 'react'
+import React from "react";
 
 const Dune = () => {
-  return (
-    <div className='pt-20'>
-        dune
-    </div>
-  )
-}
+    return <div className="pt-20">dune</div>;
+};
 
-export default Dune
+export default Dune;
