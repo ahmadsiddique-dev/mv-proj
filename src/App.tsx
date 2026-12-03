@@ -1,7 +1,11 @@
-import React from "react";
+import { Hero } from "./components/elements/Hero";
 
 const App = () => {
-    return <div>Hello</div>;
+    return (
+        <div>
+            <Hero />
+        </div>
+    );
 };
 
 export default App;
