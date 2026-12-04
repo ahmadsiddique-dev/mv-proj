@@ -19,11 +19,11 @@ const Section2 = () => {
                     and his unborn heirs from his own legacy.
                 </p>
 
-                <Link to={"/dune"}>
+                <a href={`https://chatgpt.com/?q=Before%20explaining%20you%20have%20to%20search%20on%20the%20internet%20before%20telling%20about%20dune%0Ayou%20have%20to%20tell%20about%20movie%20back%20story%20every%20thing%20i%20need%20to%20know%20before%20watching%20upcomming%20movie.%0A`}>
                     <button className="mt-7 bg-amber-600 px-7 py-3 font-semibold text-white transition hover:bg-amber-900">
                         Ask AI to explain
                     </button>
-                </Link>
+                </a>
                 <Link to={"/dune"}>
                     <button className="mt-7 ml-7 bg-amber-600 px-7 py-3 font-semibold text-white transition hover:bg-amber-900">
                         Learn More

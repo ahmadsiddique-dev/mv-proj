@@ -19,12 +19,12 @@ const Section3 = () => {
                     their real world.
                 </p>
 
-                <Link to={"/doomsday"}>
+                <a href={`https://chatgpt.com/?q=Before%20explaining%20you%20have%20to%20search%20on%20the%20internet%20before%20telling%20about%20Jumanji%0Ayou%20have%20to%20tell%20about%20movie%20back%20story%20every%20thing%20i%20need%20to%20know%20before%20watching%20upcomming%20movie.%0A`} target="_blank">
                     <button className="mt-7 bg-yellow-600 px-7 py-3 font-semibold text-white transition hover:bg-yellow-900">
                         Ask AI to explain
                     </button>
-                </Link>
-                <Link to={"/doomsday"}>
+                </a>
+                <Link to={"/jumanji"}>
                     <button className="mt-7 ml-7 bg-yellow-600 px-7 py-3 font-semibold text-white transition hover:bg-yellow-900">
                         Learn More
                     </button>

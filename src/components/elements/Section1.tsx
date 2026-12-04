@@ -20,7 +20,7 @@ const Section1 = () => {
 
                 <a
                     href={
-                        "https://chatgpt.com/?q=Explain%20how%20JWT%20authentication%20works"
+                        "https://chatgpt.com/?q=Before%20explaining%20you%20have%20to%20search%20on%20the%20internet%20before%20telling%20about%20doomsday%0Ayou%20have%20to%20tell%20about%20movie%20back%20story%20every%20thing%20i%20need%20to%20know%20before%20watching%20upcomming%20movie.%0A"
                     }
                     target="_blank"
                 >
