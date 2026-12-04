@@ -23,6 +23,7 @@ const content = [
 ];
 
 export function Hero() {
+    alert("This project is Unaffliated with movies officials and is just a Fan Project")
     const plugin = React.useRef(Autoplay({ delay: 2000 }));
     return (
         <div className="">
